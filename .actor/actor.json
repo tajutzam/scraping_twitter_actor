@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "my-cheerio-actor",
+  "title": "Cheerio Scraper Actor",
+  "description": "Scraper cepat berbasis Cheerio.",
+  "version": "1.0",
+  "dockerfile": "./Dockerfile",
+  "readme": "./README.md"
+}

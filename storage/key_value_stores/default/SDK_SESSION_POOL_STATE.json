@@ -1,0 +1,90 @@
+{
+  "usableSessionsCount": 1,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_8U6X7weHcf",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "nk_debug",
+            "value": "news_ls_sit_uat",
+            "expires": "2029-05-20T08:09:56.000Z",
+            "domain": "news.com.au",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-05-21T08:09:57.014Z",
+            "lastAccessed": "2026-05-21T08:09:57.014Z",
+            "sameSite": "none"
+          },
+          {
+            "key": "nk_ts",
+            "value": "1779350996",
+            "expires": "2029-05-20T08:09:56.000Z",
+            "domain": "news.com.au",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-05-21T08:09:57.016Z",
+            "lastAccessed": "2026-05-21T08:09:57.016Z",
+            "sameSite": "none"
+          },
+          {
+            "key": "nk",
+            "value": "6d9acd80e785a86be1f0031b5e19107a",
+            "expires": "2029-05-20T08:09:56.000Z",
+            "domain": "news.com.au",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-05-21T08:09:57.018Z",
+            "lastAccessed": "2026-05-21T08:09:57.018Z",
+            "sameSite": "none"
+          },
+          {
+            "key": "ak_bmsc",
+            "value": "7BDE89AEEDE8B1A0CBECB5059D189A8A~000000000000000000000000000000~YAAQ1/IiFy0fWj6eAQAABIiVSR/pvqVI3Fm8vIh/0seUHuKyfG0AyIDj7d3KxDnqoA5VEfbSQvKFgqWHE4LDzwazTs8/Rc80BQfb2mQ5qPW8SXdIAfuKeqBNsbtAKREIKOdHXm5Y9HiJug9gn7p/oTBubHknFkiSmh0FjmI6f9BHqQ3puLrdEib7BUa113lbbBRvC9VmC0k7koLsWEyApwd1gyAwTGA3fIUSZ3RfL2dcgIn8T5cebzkvfEdzOfR7KMnB1ICo+oubnnttPuk7+ibBZKuwEYiLad2wckAlQhU9fxTUC5DDiI/UR2y+HQlMrlIsoDN2qp4Ja1MjiOXJq/TwX+qghrJ04hgEZc0vD8i5eA2kL0DYHY206GfCjDnyKJ5akQuZ",
+            "expires": "2026-05-21T10:09:56.000Z",
+            "maxAge": 7200,
+            "domain": "news.com.au",
+            "path": "/",
+            "secure": true,
+            "httpOnly": true,
+            "hostOnly": false,
+            "creation": "2026-05-21T08:09:57.018Z",
+            "lastAccessed": "2026-05-21T08:09:57.018Z",
+            "sameSite": "none"
+          },
+          {
+            "key": "bm_mi",
+            "value": "B962B95F25DB765F033D6C144EF2BE31~YAAQ1/IiFy4fWj6eAQAABIiVSR+Wjc2SeBStx0TwOWY03/i/79oYHEi+MIYg/gkS9vzkU6s3YtsZkVif5HsE/4lmu+/ntO6SsZVR/PoJG2H2DFW41ZoEBfTPfpMf10mcLIqu6OV6nKbj8vWjAVLMKEEqpZV0MuUPbcElmqRRbEwJ8nxdN8k8DHSdClmenwz9odhkh6jcZUBvbnvwRjlCrOO+43wZQ1i8poMNRsJgmQ40sTEOwNsDhl/a6YwH0EsikGAaP/PPc8zboRTYJZ+sTvwA5qY0bJeRDgxNOrsFyxdv4QnJG5QqkgfIj9YA0k3MDV+PfjYmYMv40o2eZO4QF/8ymYSNuMsEimOyZF0Bf3khGvQpE1qpCc73CdrN0a0m/2MLdkPt690LkIgjwvLKE84UBvBsHBdpfEA1F9UnLnKb/IGFk2kOfYBU8W5Rg7L7sT8iOGDXuiYAIw==~1",
+            "expires": "2026-05-21T08:09:56.000Z",
+            "maxAge": 0,
+            "domain": "news.com.au",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-05-21T08:09:57.018Z",
+            "lastAccessed": "2026-05-21T08:09:57.018Z",
+            "sameSite": "none"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-05-21T08:59:56.027Z",
+      "createdAt": "2026-05-21T08:09:56.027Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    }
+  ]
+}
